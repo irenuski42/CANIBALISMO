@@ -49,7 +49,9 @@ La gente continúa remando, aferrándose a las ramas, comparando sus posiciones 
 Pero nadie habrá dejado de compartir el mismo destino.
 
 Y, mientras tanto, en alguna esquina, alguien seguirá observando cómo nos devoramos los unos a los otros para demostrar que todavía no hemos sido devorados.
+
 ├── README.md
 ├── critica-social.md
 ├── LICENSE.md
 └── CITATION.cff
+https://creativecommons.org/licenses/by/4.0/legalcode
