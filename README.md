@@ -3,6 +3,7 @@
 ├── LICENSE.md
 └── CITATION.cff
 (opinion propia como psicologa, texto sin basarme en bibliografia
+
 CANIBALISMO
 
 Desde una esquina observo cómo pasa la gente, empeñada en distinguirse de los demás mientras la corriente la arrastra. Cada cual parece convencido de estar construyendo su propio camino, aunque todos avanzan dentro de una misma forma de vida que rara vez se detienen a cuestionar.
